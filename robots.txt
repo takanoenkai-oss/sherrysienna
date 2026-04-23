@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://takanoenkai-oss.github.io/sherrysienna/sitemap.xml
